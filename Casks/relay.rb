@@ -2,8 +2,8 @@
 # as Casks/relay.rb. scripts/release.sh prints this file with the new
 # version and sha256 filled in.
 cask "relay" do
-  version "0.14.1"
-  sha256 "25383af1be338b4280cac75f2af8c517d1601d99fdb68e50fdb4234dc8f5d5e3"
+  version "0.14.2"
+  sha256 "9986eb9688c7459a638b02463fa7803502257a7220fe16f40ae23cf99cbfa2d6"
 
   url "https://github.com/austinejose1516/relay-releases/releases/download/v#{version}/Relay-#{version}.dmg"
   name "Relay"
