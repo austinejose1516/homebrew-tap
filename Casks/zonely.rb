@@ -1,8 +1,8 @@
 # Homebrew cask for Zonely. Lives in the tap repo (austinejose1516/homebrew-tap) as Casks/zonely.rb.
 # Update `version` and `sha256` (from the .dmg.sha256 file) on each release.
 cask "zonely" do
-  version "0.4.2"
-  sha256 "5a583b58a3d4b95881c703f5175336452113a2616df359c40bf25a1f51c733cb"
+  version "0.4.3"
+  sha256 "1ae316831c33388fb8be96dabb4b2c4bfb818624e0a1592fe52dc9b3efaaa687"
 
   url "https://github.com/austinejose1516/zonely/releases/download/v#{version}/Zonely-#{version}.dmg"
   name "Zonely"
